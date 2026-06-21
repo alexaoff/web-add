@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabPhoto — Залы</title>
+    <!-- ПОДКЛЮЧАЕМ ШРИФТЫ -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Alike&display=swap" rel="stylesheet">
+    <!-- Font Awesome для иконок соцсетей -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================================================== -->
+    <!-- ШАПКА                                                     -->
+    <!-- ========================================================== -->
+   <header>
+    <div class="header-container">
+        <div class="logo">
+            <!-- ⬇️ КАРТИНКА 79.2x81.97, ПРОЗРАЧНОСТЬ 55% -->
+            <img src="images/logo.png" alt="Логотип LabPhoto" class="logo-image">
+            <div class="logo-text">
+                <h1>LabPhoto</h1>
+                <span class="subtitle">Чиловая фотостудия</span>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="halls.html">Залы</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- ========================================================== -->
+    <!-- СТРАНИЦА "ЗАЛЫ"                                           -->
+    <!-- ========================================================== -->
+    <main>
+        <!-- Хлебные крошки -->
+        <section class="page-header">
+            <div class="container">
+                <div class="breadcrumbs">Главная → Залы</div>
+                <h1>Залы</h1>
+            </div>
+        </section>
+
+        <!-- ===== КАРТОЧКИ ЗАЛОВ ===== -->
+        <section class="halls-section">
+            <div class="container">
+                <div class="halls-grid">
+
+                    <!-- ===== ЗАЛ 1 "BASIC" ===== -->
+                    <div class="hall-card">
+                        <h3 class="hall-title">Зал 1 "Basic"</h3>
+                        <div class="hall-image" style="background-image: url('images/hall-basic.jpg');"></div>
+                        <div class="hall-info">
+                            <p>Светлый универсальный зал с большими окнами и шторами с освещением. Адаптация для портретных, семейных, модных и коммерческих съемок.<br>Минималистичный интерьер.<br>Продолжительность интерьера: 2 часа.</p>
+                        </div>
+                    </div>
+
+                    <!-- ===== ЗАЛ 2 "TOTAL BLACK" ===== -->
+                    <div class="hall-card">
+                        <h3 class="hall-title">Зал 2 "Total Black"</h3>
+                        <div class="hall-image" style="background-image: url('images/hall-black.jpg');"></div>
+                        <div class="hall-info">
+                            <p>Стильный зал с чёрным фоном для создания выразительных и контрастных кадров.<br>Идеально подходит для портретной съёмки, творческих проектов, аппаратных обложек и рекламного контента. Атмосфера пространства помогает сконцентрировать внимание на красивом и ярком.</p>
+                        </div>
+                    </div>
+
+                    <!-- ===== ЗАЛ 3 "AESTHETIC" ===== -->
+                    <div class="hall-card">
+                        <h3 class="hall-title">Зал 3 "Aesthetic"</h3>
+                        <div class="hall-image" style="background-image: url('images/hall-aesthetic.jpg');"></div>
+                        <div class="hall-info">
+                            <p>Уютный интерьерный зал в светлых тонах с элементами современного декора. Мягкая мебель, источники питания и большое количество дневного света создают теплую и естественную атмосферу. Отличный выбор для любителей общения и отдыха.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================================== -->
+    <!-- ПОДВАЛ                                                     -->
+    <!-- ========================================================== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <h2>LabPhoto</h2>
+                <p><strong>тел.:</strong> +375 (29) 589 09 09</p>
+                <p><strong>e-mail:</strong> LabPhoto@gmail.com</p>
+                <p><strong>адрес:</strong> г. Минск, ул. Куйбышева, 22, 3 этаж</p>
+            </div>
+            <div class="footer-center">
+                <p class="footer-quote">Мы делаем фотографии не камерами.<br>Мы делаем их нашими сердцами</p>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+<!-- ПОДКЛЮЧАЕМ JS -->
+<script src="script.js"></script>
+</body>
+</html>
